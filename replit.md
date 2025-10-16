@@ -9,6 +9,7 @@ This tool helps format Doxygen documentation comments by:
 - Adding consistent spacing (keyword + 1 tab)
 - Padding all lines to the same maximum length
 - Creating separator lines that match the maximum length
+- Handling both formatted and unformatted input
 
 ## Recent Changes
 - **October 16, 2025**: Initial project creation
@@ -16,6 +17,7 @@ This tool helps format Doxygen documentation comments by:
   - Implemented alignment based on longest keyword + tab
   - Added uniform line padding with `*/` suffix alignment
   - Created matching separator lines with asterisks
+  - Added input cleaning to handle already-formatted Doxygen blocks
 
 ## Usage
 Run the script interactively:
